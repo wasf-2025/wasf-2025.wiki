@@ -8,8 +8,7 @@ Short introduction (background, research interests).
 ---
 
 ## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
+- Testing
 
 ---
 
