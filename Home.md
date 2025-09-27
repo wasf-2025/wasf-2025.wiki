@@ -13,6 +13,9 @@ This space is for sharing ideas, notes, and resources during our stay.
 ## 👥 Participants
 [[Participants]]
 
+## 📝 Note taking
+[[Note-taking]]
+
 ## 📌 Practical information 
 For information regarding program, accommodation and transportation please see:
 [Forum website](https://wasp-sweden.org/wallenberg-advanced-scientific-forum-2025/)
