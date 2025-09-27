@@ -1,2 +1,3 @@
-[[Home]]
-[[Note taking]]
+## [[Home]]
+## [[Note taking]]
+## [[Participants]]
