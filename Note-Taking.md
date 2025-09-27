@@ -3,7 +3,7 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 
 ---
 
-## 📂 Sub-Notes
+## 📂 Notes
 
 - [[Meeting Notes (Example)]]
 - ...
