@@ -22,3 +22,8 @@ Pro tip for web users: Create the link first and click it to automatically go in
 
 
 ---
+
+## 📚 Overleaf 
+[Template for WASF2025-position-paper](https://www.overleaf.com/project/68b695419ac48ad5176f036f)
+
+---
