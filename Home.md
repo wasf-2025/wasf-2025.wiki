@@ -5,7 +5,7 @@ This space is for sharing ideas, notes, and resources during our stay.
 ---
 
 ## 📌 How to Use This Wiki
-- Each participant has their own page for drafts, thoughts, and notes.  
+- Each participant has their own page for drafts, thoughts, and personal notes.  
 - Feel free to cross-link to others’ pages, or create additional pages for specific topics.  
 - Please keep edits constructive and collaborative. 
 
