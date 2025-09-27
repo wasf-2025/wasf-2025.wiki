@@ -1,5 +1,3 @@
-# 📝 Note Taking
-
 This is the central hub for project notes.  
 Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).  
 
