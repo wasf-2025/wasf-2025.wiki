@@ -14,7 +14,7 @@ This space is for sharing ideas, notes, and resources during our stay.
 [[Participants]]
 
 ## 📝 Note taking
-[[Note-taking]]
+[[Note taking]]
 
 ## 📌 Practical information 
 For information regarding program, accommodation and transportation please see:
