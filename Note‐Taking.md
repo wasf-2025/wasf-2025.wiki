@@ -1,0 +1,21 @@
+# 📝 Note Taking
+
+This is the central hub for project notes.  
+Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).  
+
+---
+
+## 📂 Sub-Notes
+
+- [[Meeting Notes (Example)]]
+- ...
+
+---
+
+## 🗒️ How to add a new note
+1. Create a new wiki page by adding a Markdown file (e.g., `Research.md`).
+2. Add a link here like `[[Research]]`.
+3. Commit and push — it will automatically become a clickable page in the wiki.
+
+
+---
