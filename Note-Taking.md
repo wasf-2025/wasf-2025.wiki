@@ -18,4 +18,7 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 3. Commit and push — it will automatically become a clickable page in the wiki.
 
 
+Pro tip for web users: Create the link first and click it to automatically go into edit mode for the Markdown file
+
+
 ---
