@@ -1,3 +1,3 @@
-## [[Home]]
-## [[Note taking]]
-## [[Participants]]
+## 🏠 [[Home]]
+## 📝 [[Note taking]]
+## 👥 [[Participants]]
