@@ -58,7 +58,9 @@ Meaningful:
  * Can we have 'Baby' multimodal evaluation? - Not just learning from other things.
 * Can we build something that measures progress reliably from a scientific perspective that leads to movements in the right direction.
   * How can we measure an imaginary system we do not know yet? How can we ensure that benchmarks aren't left behind as models improve?
-  * How do we position ourselves to take on models that aren't tackled by other benchmarks? Do not just assess what models are best at?
+  * How do we position ourselves to take on models that aren't tackled by other benchmarks? 
+  * How to not just assess what models are currently best at.
+  * How to tackle more fundamental problems.
   * How can we ensure evaluation accurately reflects individuals within society?
 
 
