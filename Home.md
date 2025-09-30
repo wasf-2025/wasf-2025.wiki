@@ -10,6 +10,12 @@ This space is for sharing ideas, notes, and resources during our stay.
 - Please keep edits constructive and collaborative. 
 
 
+## 📅 Program
+![alt](url)
+
+[Program in pdf format](https://github.com/wasf-2025/wasf-2025/blob/826b288f5e69d717d893d0b9a1225709719d26e7/WASF%202025%20v3.pdf)
+
+
 ## 👥 Participants
 [[Participants]]
 
