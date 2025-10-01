@@ -12,12 +12,17 @@ Is this way of looking at evaluation universal?
 Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Text: Carry the intended meaning. Would a typical speaker of the language understand what was meant? Code: Executable code, does something useful  
 * Speech: Transcribable (Catch every word), meaningful ie propositional content (you don’t need all the words to understand the meaning)
+* Sign Language: Plausible human poses (not necessarily plausible motion), meaningful ie propositional content
+* Dance/Co speech gesturing:  Plausible human poses, Appropriateness
 
 ### Naturalness
 Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
 * Text: Passes the Turing test (Human Level), Benchmark threshold. Code: (Good code? No really discussed)
 * Speech: Voice-like, expressive
+* Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
+* Dance/Co speech gesturing:  Alignment + Motion dynamics
 
 ### Capabilities
 * Text: Coding, Math, Long-context, Tool use, Reasoning
 * Speech: TBA
+* Sign Language/Motion: 
