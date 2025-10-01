@@ -76,11 +76,12 @@ Meaningful:
 
 # Meeting 3
 ## Discussions on our poster
-- Majority of people asked about either societal needs or evaluation design, otherwise almost all discussion was on customisable presentation
+- Majority of people asked about either societal needs or inclusive evaluation design, otherwise almost all discussion was on customisable presentation
 - People were confused by what we meant by customisable presentation, after understanding what this meant all saw this as beneficial.
   - Demographic information was a key focus many liked.
 - How people interpreted inclusive design differed vastly between individuals, many talking about cultures and languages, few discussed it in terms of general underrepresented groups.
 - LLMs failing to understand cultural concepts (e.g., a person mentioned that it would hallucinate meaning behind specific cultural practices).
+  - Stereotyping across language models, keeping factual knowledge without forgetting facts, leading to keeping stereotypes about those groups even in new languages.
 - Most had an example themselves of how inclusivity failed within their area, usually with a specific example.
 - Issue of how to perform inclusive evaluation was mentioned, due to underrepresented groups also being underrepresented within academia or industry.
 - A couple people did not initially see the point in inclusivity, until examples were given, at which point the purpose was understood.
@@ -91,6 +92,7 @@ Meaningful:
 
 
 ## Discussions at other poster
+
 * Many good practices overlap with our discussion (group 1)
 * Our perspectives on benchmarking might be useful for dealing with their pitfalls, e.g., lock-in.
 * Iterated challenges.
@@ -111,6 +113,11 @@ Meaningful:
   * reliability
   * reproducibility
   * efficiency
+* What to evaluate
+* How to create incentives
+* Target groups
+* Taxonomy for evaluation across modalities and disciplines
+* User centric evaluation
 
 
 
