@@ -42,3 +42,9 @@
 * develop a vocabular that's general to all the fields, instead of domain-specific opaque technical terms
 * motivation: develop a common vocabulary, share best practices and identify blind spots
 * methodology: create a matrix of domains vs. themes, e.g. long tail evaluations, multiple ground truths, naturalness, consistency, user evaluation, impact of context and culture on what's being measured 
+
+# Day 2 - post-poster: getting started on identifying dimensions for the taxonomy
+* evaluations that give you insight into what's not working and how you can get insight are good. In-person studies in robot interaction and structured interviews can provide that, prolific can't
+* iterative feedback process for systems. formative assessment is like homework, for learning, and summative is the test at the end of a class
+* columns can be tasks (not general domains) and rows could be the general categories from what the other group was doing. We can build a prototype to see if the cells in this make sense
+* 
