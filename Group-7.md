@@ -12,25 +12,31 @@ Is this way of looking at evaluation universal?
 Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? 
 * Code: Executable code → does something useful  
-* Speech: Transcribable (Catch every word) → meaningful ie propositional content (you don’t need all the words to understand the meaning)
+* Speech: Transcribable (Catch every word) → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
 * Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content
 * Dance/Co speech gesturing:  Plausible human poses → Appropriateness
-* Image: Structure →  Meaningful recognisable 
-* Video: 
+* Image: Structure → Meaningful recognisable 
+* Video: Continuous/Coherence → Meaningful recognisable 
+* Robotics: Possible → Functional
 
 ### Naturalness
 Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
-* Text: Passes the Turing test (Human Level), Benchmark threshold.
-* Code: (Good code? No really discussed)
-* Speech: Voice-like, expressive, prosody
+* Text: Passes the Turing test (Human Level), Benchmark threshold. _BM: LMSYS Chatbot Arena_
+* Code: (Good code? Not really discussed)
+* Speech: Voice-like, expressive, prosody, (_BM: TTS Arena_)
 * Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
 * Dance/Co speech gesturing:  Alignment + Motion dynamics
 * Image: Naturally grounded (but based on conditioning, it is ok with astronauts riding horses on the moon), low noise
 * Video: Physics grounding, temporal consistency, object permanence etc
+* Robotics: Human-like movement, Smoothness, Consistency of speed
 
 ### Capabilities/Application
-* Text: Coding, Math, Long-context, Tool use, Reasoning
-* Speech: TBA
-* Sign Language/Motion: 
+* Text: Style, Coding (_BM: SWE-bench, LiveCode Bench_), Math, Long-context (_BM: HELMET, RULER_), Tool use (_BM: GAIA, TAU2 Bench, MCPBench_), Reasoning (_BM: ARC AGI, ARC (A12), Game evaluation_), Knowledge (_BM: MMLU, MMLU Pro/Reduc + GPQA Diamond + HLE_), Instruction following (_BM: IFBench_)
+* Speech: ?
+* Sign Language/Motion: ?
 * Image: Style, Artistry, Photorealistic, Cartoon
-* Video: 
+* Video: ?
+* Robotics: ?
+
+### Society Impact
+* Text: (_BM: Heisse Lab, Anthropic, ML Commons, METR, UK AISI, CAIS_)
