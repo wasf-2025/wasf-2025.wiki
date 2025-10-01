@@ -91,7 +91,26 @@ Meaningful:
 
 
 ## Discussions at other poster
+* Many good practices overlap with our discussion (group 1)
+* Our perspectives on benchmarking might be useful for dealing with their pitfalls, e.g., lock-in.
+* Iterated challenges.
+* Invite leaders that others follow.
+* Quantitative vs. qualitative.
+* Current benchmarking is missing the qualitative angle.
+* Paper discussion process.
+* JUICE (justify your choice).
+* The perspective of different user groups was often invisible, or absorbed into "context".
+* Mismatching as a strong disentanglement tool.
+* I think we have enough good ideas in this group that we can easily find something meaningful that (a subset of us) can do together.
+* Benchmarking scalability.
 
+* Many different users involved in eval (academics, industry but also hobbyists)
+* User-centric evaluation was central in several groups
+* Current good and bad practices
+* Tradeoffs: 
+  * reliability
+  * reproducibility
+  * efficiency
 
 
 
