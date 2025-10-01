@@ -1,0 +1,23 @@
+## 251001 13.00-15.00
+**Big question**
+
+Is this way of looking at evaluation universal? 
+
+"-Robotics would break it immediately 
+-But is robotics even gen AI?
+-Maybe we should talk about a valid output space?"
+
+
+### Intelligibility/Correctness
+Discussion: Does it have to be grammatically  correct to be intelligible? No
+* Text: Carry the intended meaning. Would a typical speaker of the language understand what was meant? Code: Executable code, does something useful  
+* Speech: Transcribable (Catch every word), meaningful ie propositional content (you don’t need all the words to understand the meaning)
+
+### Naturalness
+Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
+* Text: Passes the Turing test (Human Level), Benchmark threshold. Code: (Good code? No really discussed)
+* Speech: Voice-like, expressive
+
+### Capabilities
+* Text: Coding, Math, Long-context, Tool use, Reasoning
+* Speech: TBA
