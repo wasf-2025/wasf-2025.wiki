@@ -13,7 +13,7 @@ Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? 
 * Code: Executable code → does something useful  
 * Speech: Transcribable (Catch every word) → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
-* Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content
+* Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content (_BM: Phoenix_)
 * Dance/Co speech gesturing:  Plausible human poses → Appropriateness
 * Image: Structure → Meaningful recognisable 
 * Video: Continuous/Coherence → Meaningful recognisable 
@@ -23,9 +23,9 @@ Discussion: Does it have to be grammatically  correct to be intelligible? No
 Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
 * Text: Passes the Turing test (Human Level), Benchmark threshold. _BM: LMSYS Chatbot Arena_
 * Code: (Good code? Not really discussed)
-* Speech: Voice-like, expressive, prosody, (_BM: TTS Arena_)
+* Speech: Voice-like, expressive, prosody, (_BM: TTS Arena, TTSDS2_)
 * Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
-* Dance/Co speech gesturing:  Alignment + Motion dynamics
+* Dance/Co speech gesturing:  Alignment + Motion dynamics (_BM: GENEA Challenge_)
 * Image: Naturally grounded (but based on conditioning, it is ok with astronauts riding horses on the moon), low noise
 * Video: Physics grounding, temporal consistency, object permanence etc
 * Robotics: Human-like movement, Smoothness, Consistency of speed
