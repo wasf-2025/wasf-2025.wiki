@@ -74,6 +74,23 @@ Meaningful:
 * Sound but scalable benchmarks
 * Uni/Multimodal
 
+# Meeting 3
+## Discussions on our poster
+- Majority of people asked about either societal needs or evaluation design, otherwise all discussion was on customisable presentation
+- People were confused by what we meant by customisable presentation, after understanding what this meant all saw this as beneficial.
+  - Demographic information was a key focus many liked.
+- How people interpreted inclusive design differed vastly between individuals, many talking about cultures and languages, few discussed it in terms of general underrepresented groups.
+- LLMs failing to understand cultural concepts (e.g., a person mentioned that it would hallucinate meaning behind specific cultural practices).
+- Most had an example themselves of how inclusivity failed within their area, usually with a specific example.
+- Issue of how to perform inclusive evaluation was mentioned, due to underrepresented groups also being underrepresented within academia or industry.
+- A couple people did not initially see the point in inclusivity, until examples were given, at which point the purpose was understood.
+- The topic of evaluating and benchmarking education was brought up, and how to effectively do this, though this branched into a separate discussion.
+- Scalability was vaguely mentioned though only in the concept of inclusivity.
+- No discussion surrounding the advancing science part or targeting important scientific needs (though, this could be seen as this is a 'given' so no real need to discuss).
+
+
+
+## Discussions at other poster
 
 
 
