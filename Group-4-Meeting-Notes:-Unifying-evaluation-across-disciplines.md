@@ -1,3 +1,5 @@
+# Day 1 - finding a question to work on
+
 * possible problem to work on - if you mapped out evaluation methods in all of the fields, where would there be plank spots?
 * how to evaluate when there's no singular ground truth
 * what to do about evaluation when you would have to ask a human every time and that's expensive
@@ -30,3 +32,13 @@
 * in some fields, you do evaluation by sampling lots of outputs and projecting them into an embedding space and then comparing that to your gold distribution
 * we can tackle a taxonomy / map / framework of evaluations for our poster?
 * in graphics, there is scepticism about the value of quantitative metrics, and in vision they're very used to them
+
+# Day 2 - preparing a poster on A Taxonomy of Evaluation of Generative AI across Different Domains to Identify Blindspots
+* questions for the poster: why is this problem relevant, how will we identify dimensions
+* find a structure and fill in the details
+* we don't have to present a simple solution this week in this group, it could also be a proposal for e.g. a forum where researchers can compare their evaluation approaches
+* we could do a model application here and pick some domains and some dimensions
+* we might have to subselect tasks from each of our domains because that would be too many otherwise, especially for NLP
+* develop a vocabular that's general to all the fields, instead of domain-specific opaque technical terms
+* motivation: develop a common vocabulary, share best practices and identify blind spots
+* methodology: create a matrix of domains vs. themes, e.g. long tail evaluations, multiple ground truths, naturalness, consistency, user evaluation, impact of context and culture on what's being measured 
