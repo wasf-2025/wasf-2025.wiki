@@ -67,11 +67,12 @@ Meaningful:
 # Building Better Benchmarks - Meeting 2
 
 ## Overall Question 
-How can we develop benchmarks, or other evaluation methods, to address important scientific and societal needs that are underserved by current benchmarking culture?
-- Aim towards advancing science
-- Living benchmarks
-- Unimodel/Multimodal
-- 
+### How can we develop benchmarks, or other evaluation methods, to address important scientific and societal needs that are underserved by current benchmarking culture?
+* Inclusive evaluation design
+* Advancing science to lay the foundation for the next generation of AI models
+* Customisable presentation, no global scores
+* Sound but scalable benchmarks
+* Uni/Multimodal
 
 
 
