@@ -1,4 +1,4 @@
-# Building Better Benchmarks
+# Building Better Benchmarks - Meeting 1
 
 ## Reasons for Selecting
 
@@ -62,5 +62,22 @@ Meaningful:
   * How to not just assess what models are currently best at.
   * How to tackle more fundamental problems.
   * How can we ensure evaluation accurately reflects individuals within society?
+
+
+# Building Better Benchmarks - Meeting 2
+
+## Overall Question 
+How can we develop benchmarks, or other evaluation methods, to address important scientific and societal needs that are underserved by current benchmarking culture?
+- Aim towards advancing science
+- Living benchmarks
+- Unimodel/Multimodal
+- 
+
+
+
+
+
+
+
 
 
