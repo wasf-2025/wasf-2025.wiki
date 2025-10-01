@@ -15,9 +15,10 @@ Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Speech: Transcribable (Catch every word) → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
 * Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content (_BM: Phoenix_)
 * Dance/Co speech gesturing:  Plausible human poses → Appropriateness
-* Image: Structure → Meaningful recognisable 
+* Image: Structure → Meaningful recognisable (_BM: ConceptBench/CompAlign_)
 * Video: Continuous/Coherence → Meaningful recognisable 
 * Robotics: Possible → Functional
+* VLMs: Correct → Meaningful (_BM: CLIP_)
 
 ### Naturalness
 Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
@@ -26,9 +27,10 @@ Discussion: Text has passed turing test. It does not matter if we compare to the
 * Speech: Voice-like, expressive, prosody, (_BM: TTS Arena, TTSDS2_)
 * Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
 * Dance/Co speech gesturing:  Alignment + Motion dynamics (_BM: GENEA Challenge_)
-* Image: Naturally grounded (but based on conditioning, it is ok with astronauts riding horses on the moon), low noise
-* Video: Physics grounding, temporal consistency, object permanence etc
+* Image: Naturally grounded (but based on conditioning, it is ok with astronauts riding horses on the moon), low noise (_BM: GenAI Bench, T2I-CompBench ++_)
+* Video: Physics grounding, temporal consistency, object permanence etc (_BM: VideoArena (Artif. Analysis), VBench-2.0, TemporalBench, FETV_)
 * Robotics: Human-like movement, Smoothness, Consistency of speed
+* VLMs: Human-level (_BM: Video-eval pro, MegaBench_)
 
 ### Capabilities/Application
 * Text: Style, Coding (_BM: SWE-bench, LiveCode Bench_), Math, Long-context (_BM: HELMET, RULER_), Tool use (_BM: GAIA, TAU2 Bench, MCPBench_), Reasoning (_BM: ARC AGI, ARC (A12), Game evaluation_), Knowledge (_BM: MMLU, MMLU Pro/Reduc + GPQA Diamond + HLE_), Instruction following (_BM: IFBench_)
