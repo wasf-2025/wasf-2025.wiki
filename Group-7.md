@@ -22,7 +22,7 @@ Discussion: Does it have to be grammatically  correct to be intelligible? No
 
 ### Naturalness
 Discussion: Text has passed turing test. It does not matter if we compare to the average, or the best human. 
-* Text: Passes the Turing test (Human Level), Benchmark threshold. _BM: LMSYS Chatbot Arena_
+* Text: Passes the Turing test (Human Level), Benchmark threshold. _BM: LMSYS Chatbot Arena, Alpaca Eval_
 * Code: (Good code? Not really discussed)
 * Speech: Voice-like, expressive, prosody, (_BM: TTS Arena, TTSDS2_)
 * Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
@@ -33,7 +33,7 @@ Discussion: Text has passed turing test. It does not matter if we compare to the
 * VLMs: Human-level (_BM: Video-eval pro, MegaBench_)
 
 ### Capabilities/Application
-* Text: Style, Coding (_BM: SWE-bench, LiveCode Bench_), Math, Long-context (_BM: HELMET, RULER_), Tool use (_BM: GAIA, TAU2 Bench, MCPBench_), Reasoning (_BM: ARC AGI, ARC (A12), Game evaluation_), Knowledge (_BM: MMLU, MMLU Pro/Reduc + GPQA Diamond + HLE_), Instruction following (_BM: IFBench_)
+* Text: Style, Coding (_BM: SWE-bench, LiveCode Bench_), Math (_BM: GSM8K, MATH, AIME24, 25, Frontier Math, HLE_), Long-context (_BM: HELMET, RULER_), Tool use (_BM: GAIA, TAU2 Bench, MCPBench_), Reasoning (_BM: ARC AGI, ARC (A12), Game evaluation_), Knowledge (_BM: MMLU, MMLU Pro/Redux + GPQA Diamond + HLE_), Instruction following (_BM: IFEval, IFBench_)
 * Speech: ?
 * Sign Language/Motion: ?
 * Image: Style, Artistry, Photorealistic, Cartoon
