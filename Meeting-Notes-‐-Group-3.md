@@ -76,7 +76,7 @@ Meaningful:
 
 # Meeting 3
 ## Discussions on our poster
-- Majority of people asked about either societal needs or evaluation design, otherwise all discussion was on customisable presentation
+- Majority of people asked about either societal needs or evaluation design, otherwise almost all discussion was on customisable presentation
 - People were confused by what we meant by customisable presentation, after understanding what this meant all saw this as beneficial.
   - Demographic information was a key focus many liked.
 - How people interpreted inclusive design differed vastly between individuals, many talking about cultures and languages, few discussed it in terms of general underrepresented groups.
