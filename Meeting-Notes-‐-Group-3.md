@@ -105,20 +105,30 @@ Meaningful:
 * Mismatching as a strong disentanglement tool.
 * I think we have enough good ideas in this group that we can easily find something meaningful that (a subset of us) can do together.
 * Benchmarking scalability.
-
-* Many different users involved in eval (academics, industry but also hobbyists)
-* User-centric evaluation was central in several groups
 * Current good and bad practices
+* Difficulty in defining terms such as qualitative, quantitative, subjective, and objective.
 * Tradeoffs: 
   * reliability
   * reproducibility
   * efficiency
-* What to evaluate
-* How to create incentives
-* Target groups
-* Taxonomy for evaluation across modalities and disciplines
-* User centric evaluation
 
+## Next Steps
+* The core of evaluation
+  * What to evaluate
+  * Quantitative - qualitative
+* By whom for whom?
+  * Target groups (academics, industry, hobbyist)
+  * Inclusive
+  * User centric evaluation
+* Modalities
+  * Taxonomy for evaluation across modalities and disciplines
+* Benchmarking
+  * Scalability (as a way to develop and evaluate benchmarking)
+  * Unimodal + multimodal
+  * Customisable presentation of results
+* Impact
+  * How to create incentives
+  * How to do outreach
 
 
 
