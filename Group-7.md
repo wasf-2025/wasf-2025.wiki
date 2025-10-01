@@ -47,4 +47,4 @@ Discussion: Text has passed turing test. It does not matter if we compare to the
 [HF Benchmark list](https://github.com/huggingface/evaluation-guidebook/blob/main/yearly_dives/2025-evaluations-for-useful-models.md)
 
 ![IMG_3531](https://github.com/user-attachments/assets/d1ea97af-6fac-4153-bf22-64e748dd9c95)
-![IMG_3532](https://github.com/user-attachments/assets/7d4679c9-eb2f-4749-b581-dc9c5497e734)
+![IMG_2478](https://github.com/user-attachments/assets/b7552116-a1c5-4212-952b-5d0c3c81fed2)
