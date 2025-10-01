@@ -40,3 +40,5 @@ Discussion: Text has passed turing test. It does not matter if we compare to the
 
 ### Society Impact
 * Text: (_BM: Heisse Lab, Anthropic, ML Commons, METR, UK AISI, CAIS_)
+
+[HF Benchmark list](https://github.com/huggingface/evaluation-guidebook/blob/main/yearly_dives/2025-evaluations-for-useful-models.md)
