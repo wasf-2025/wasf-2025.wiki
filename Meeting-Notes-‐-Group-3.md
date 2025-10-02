@@ -151,7 +151,7 @@ Below is a proposal for a shared perspective of evaluation and where the work of
    * Scalability (as a way to develop and evaluate benchmarking)  
    * Unimodal \+ multimodal  
    * Customisable presentation of results  
-   * Systematisation of the aspects above  
+   * Systematization of the aspects above  
    * Living and continuously updated to be relevant  
    * Not as an afterthought   
    * Determine specific examples of how this can be done  
@@ -161,3 +161,87 @@ Below is a proposal for a shared perspective of evaluation and where the work of
    * How to create impact
 
 We also think that example **use cases** illustrating what is missing and/or important will be a great way of making the discussion in the position more concrete and accessible to the reader **(Proposal: all groups)**
+
+## Use Cases
+
+### Expressive Speech Synthesis Benchmarking
+
+* 
+
+### Multimodal \- Motion and Speech Benchmarking
+
+* 
+
+## Enhancing Benchmarks
+
+### Embracing Human Level Variation \- Enriching Benchmarks
+
+* Interrater variation, variance in ratings between raters  
+  * Provides information about ambiguity, information about receiver  
+  * In a dataset with ambiguity in ratings, what do you score against?  
+    * Valid when fitting to a single category?  
+  * Common approach is to ignore problem  
+  * Demographic data of rater is relevant \- e.g. [Interspeech 2024 paper](https://www.isca-archive.org/interspeech_2023/chiang23_interspeech.html)  
+  * Codemixing/Codeswitching  
+  * Native/Non-Native  
+  * Accents
+
+### How to Sample Representative Data
+
+* Multilingual Model Benchmarking  
+  * 
+
+### Enhanced Metadata during Benchmark Creation
+
+* Sourcing of data  
+* Demographics of those who created data
+
+### Scaling Laws for Benchmark Creation
+
+* Problem: Given a constraint budget for resource creation, what to best do?  
+* Limits of Evaluation  
+* Rarely discussed minimum amount of data needed  
+  * See papers by Cassia Valentini-Botinhao in speech  
+* Scaling laws for annotation and evaluation  
+* Optimising for:  
+  * Diversity  
+  * Double annotation  
+  * Raters required
+
+### Value of Human Data
+
+* What writing do people like better?  
+* What speech styles do people like better?  
+* Lacking this, we have little knowledge available to be able to create opinion scores of individuals  
+* Example \- Blizzard Challenge, publicly available human rating data, allows for models that model human opinion.  
+* Does not exist in certain fields \- motion  
+* LMArena, UTMOS
+
+### Questions to Ask When Designing Benchmarks
+
+* Purpose  
+  * What is the goal of this benchmark?  
+* Data  
+  * Will this benchmark provide valuable data?  
+  * Will this benchmark provide interesting data?  
+  * Will this benchmark provide usable data?  
+  * What metadata should be available for data within this benchmark?  
+  * What are we measuring as inputs and outputs of the benchmark?  
+  * How descriptive/prescriptive will this benchmark be?  
+* What societal groups will this benchmark serve?  
+* Longevity (e.g., [Universal Dependencies](https://universaldependencies.org/))  
+  * How long will this benchmark stay relevant in its current form?   
+  * Should this benchmark be a living benchmark?  
+  * If a living benchmark, how often should this be updated?  
+  * How do we handle versioning of this benchmark?  
+* Upgrading/Enhancing/Improving Benchmarks  
+  * Can we release this benchmark before it is perfect? (yes)  
+  * How do we develop a framework for future-proofing upgrading this benchmark?  
+  * How can we form a community for improving upon this benchmark?  
+* Avoiding limitations  
+  * What pitfalls should we be aware of?  
+  * Have we ensured to create a train/val/test split?  
+  * How do we motivate our train/val/test split?  
+  * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
+  * Should we define a method for creating train/val/test splits?
+
