@@ -13,7 +13,7 @@ Is this way of looking at evaluation universal?
 * Sign Language/motion: Plausible human poses (_BM: Motion dynamics, physical constraints_) 
 * Image: (_BM: FID_)
 
-### Correctness → Intelligibility
+### Correctness/Plausibility → Intelligibility
 Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? (_BM: HelloSWAG, Winograd_)
 * Code: Executable code → does something useful  
