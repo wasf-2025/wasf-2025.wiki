@@ -22,4 +22,5 @@
 
 # (Group 7)
 
-[[Correctness Intelligibility]]
+[[Correctness Plausibility]]
+[[Intelligibility]]
