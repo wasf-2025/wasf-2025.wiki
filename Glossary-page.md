@@ -22,4 +22,4 @@
 
 # (Group 7)
 
-[[Correctness or Intelligibility]]
+[[Correctness Intelligibility]]
