@@ -6,7 +6,11 @@ Does the model output conform to
 
 The difference here is a matter of emphasis or intention, rather than a mathematical / machine learning distinction.
 
+This is related and possibly the same thing as [[Correctness or Intelligibility]]
+
 
 # Example task
 
 Molecule generation
+
+
