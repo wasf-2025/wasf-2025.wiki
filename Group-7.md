@@ -10,7 +10,8 @@ Is this way of looking at evaluation universal?
 ### Output
 * Text: Aligned with data, (_BM: Perplexity, BLEU_) 
 * Speech: Aligned with data (_BM: Signal based, distribution_) 
-* Sign Language: Plausible human poses (_BM: Motion dynamics, physical constraints_) 
+* Sign Language/motion: Plausible human poses (_BM: Motion dynamics, physical constraints_) 
+* Image: (_BM: FID_)
 
 ### Correctness → Intelligibility
 Discussion: Does it have to be grammatically  correct to be intelligible? No
