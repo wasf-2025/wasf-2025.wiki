@@ -2,7 +2,7 @@
                 
 [[Robustness to Distribution Shift]]
 
-[[Human-likeness/Naturalness]]
+[[Human-likeness Naturalness]]
 
 [[Diversity of Output]]
 
@@ -21,6 +21,10 @@
 [[Longterm consistency]]
 
 # (Group 7)
+In order of importance / priority
 
 [[Correctness Plausibility]]
+
 [[Intelligibility]]
+
+[[Human-likeness Naturalness]]
