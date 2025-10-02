@@ -7,13 +7,17 @@ Is this way of looking at evaluation universal?
 -But is robotics even gen AI?
 -Maybe we should talk about a valid output space?"
 
+### Output
+* Text: Aligned with data, (_BM: Perplexity, BLEU_) 
+* Speech: Aligned with data (_BM: Signal based, distribution_) 
+* Sign Language: Plausible human poses (_BM: Motion dynamics, physical constraints_) 
 
 ### Correctness → Intelligibility
 Discussion: Does it have to be grammatically  correct to be intelligible? No
 * Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? (_BM: HelloSWAG, Winograd_)
 * Code: Executable code → does something useful  
 * Speech: Transcribable (Catch every word) (_BM: Embedding distance - model based, Whisper for TTS - model based_) → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
-* Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content (_BM: Phoenix_)
+* Sign Language: meaningful ie propositional content (_BM: Phoenix_), Sync between manual and non manual features
 * Dance/Co speech gesturing:  Plausible human poses → Appropriateness
 * Image: Structure → Meaningful recognisable (_BM: ConceptBench/CompAlign_)
 * Video: Continuous/Coherence → Meaningful recognisable 
@@ -25,7 +29,7 @@ Discussion: Text has passed turing test. It does not matter if we compare to the
 * Text: Passes the Turing test (Human Level), Benchmark threshold. _BM: LMSYS Chatbot Arena, Alpaca Eval_
 * Code: (Good code? Not really discussed)
 * Speech: Voice-like, expressive, prosody, (_BM: TTS Arena, TTSDS2_)
-* Sign Language: Expressiveness, transition between signs, Sync between manual and non manual features
+* Sign Language: Expressiveness, transition between signs, 
 * Dance/Co speech gesturing:  Alignment + Motion dynamics (_BM: GENEA Challenge_)
 * Image: Naturally grounded (but based on conditioning, it is ok with astronauts riding horses on the moon), low noise (_BM: GenAI Bench, T2I-CompBench ++_)
 * Video: Physics grounding, temporal consistency, object permanence etc (_BM: VideoArena (Artif. Analysis), VBench-2.0, TemporalBench, FETV_)
