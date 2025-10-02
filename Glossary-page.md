@@ -6,6 +6,8 @@ The idea is to develop a shared vocabulary that helps us communicate across grou
 
 [[Human-likeness Naturalness]]
 
+[[Appropriateness]]
+
 [[Diversity of Output]]
 
 [[Faithfulness to World Data / Factuality]]
@@ -22,6 +24,14 @@ The idea is to develop a shared vocabulary that helps us communicate across grou
 
 [[Longterm consistency]]
 
+[[Efficiency]]
+
+[[Robustness to new tasks]]
+
+[[Uncertainty aware]]
+
+[[Robustness to meaningless variance]]
+
 ## (Group 7)
 In order of importance / priority
 
@@ -34,6 +44,8 @@ In order of importance / priority
 [[Human-likeness Naturalness]]
 
 [[Social impacts]]
+
+[[Bias]]
 
 [[Capability Application]]
 
