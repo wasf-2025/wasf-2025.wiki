@@ -32,6 +32,8 @@ The idea is to develop a shared vocabulary that helps us communicate across grou
 
 [[Robustness to meaningless variance]]
 
+[[Intelligibility]] 
+
 ## (Group 7)
 In order of importance / priority
 
