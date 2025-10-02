@@ -1,6 +1,7 @@
 # Definition
 Output needs to be relevant & correct with regard to the input context.
 
+Related to/same as [[Intelligibility]]? 
 
 # Example Task
 
