@@ -1,3 +1,5 @@
+The idea is to develop a shared vocabulary that helps us communicate across groups.
+
 ## (Group 4)
                 
 [[Robustness to Distribution Shift]]
