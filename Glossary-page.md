@@ -34,6 +34,8 @@ The idea is to develop a shared vocabulary that helps us communicate across grou
 
 [[Intelligibility]] or [[Correctness]] - these are hard to nail down! and also faithfulness to the data
 
+[[Safety]]
+
 ## (Group 7)
 In order of importance / priority
 
