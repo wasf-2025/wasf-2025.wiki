@@ -20,11 +20,19 @@
 
 [[Longterm consistency]]
 
-# (Group 7)
+## (Group 7)
 In order of importance / priority
 
 [[Correctness Plausibility]]
 
 [[Intelligibility]]
 
+[[Meaning]]
+
 [[Human-likeness Naturalness]]
+
+[[Social impacts]]
+
+[[Capability Application]]
+
+[[Reliability]]
