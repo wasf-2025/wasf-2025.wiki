@@ -2,6 +2,9 @@
 
 Evaluation of model's ability to perform well in parts of the problem space that are not dominant in the training data.
 
+Is this same/different from [[Generalization]] (e.g. in speech/language) where the combinatorics of the problem ensures that there are always novel outputs that need to be generated?
+
+Is this same/different from Evaluation for [[Bias]]?
 
 # Example
 
