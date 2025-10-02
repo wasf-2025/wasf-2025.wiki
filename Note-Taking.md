@@ -5,6 +5,7 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 
 ## 📂 Notes
 - [[Group 7]]
+- [[Glossary page]] (Group 4 ++)
 - [[Meeting Notes (Example)]]
 - ...
 
