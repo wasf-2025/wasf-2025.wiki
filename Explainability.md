@@ -6,4 +6,5 @@ Also [[Interpretability]]
 
 # Example / techniques
 - Structural Equation Models
-- factor analyses
+- factor analyses, Shapley analyses
+- gradCAM, attention maps
