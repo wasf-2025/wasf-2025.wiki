@@ -4,6 +4,8 @@
 
 Also [[Interpretability]]
 
+Is this this theme at the same level of analyses as the others?
+
 # Example / techniques
 - Structural Equation Models
 - factor analyses, Shapley analyses
