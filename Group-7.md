@@ -10,9 +10,9 @@ Is this way of looking at evaluation universal?
 
 ### Correctness → Intelligibility
 Discussion: Does it have to be grammatically  correct to be intelligible? No
-* Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? 
+* Text: Correct, readable text → Carry the intended meaning. Would a typical speaker of the language understand what was meant? (_BM: HelloSWAG, Winograd_)
 * Code: Executable code → does something useful  
-* Speech: Transcribable (Catch every word) → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
+* Speech: Transcribable (Catch every word) (_BM: Embedding distance - model based, Whisper for TTS - model based → meaningful ie propositional content (you don’t need all the words to understand the meaning) (_BM: Blizzard Challenge_)
 * Sign Language: Plausible human poses (not necessarily plausible motion) → meaningful ie propositional content (_BM: Phoenix_)
 * Dance/Co speech gesturing:  Plausible human poses → Appropriateness
 * Image: Structure → Meaningful recognisable (_BM: ConceptBench/CompAlign_)
