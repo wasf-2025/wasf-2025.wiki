@@ -174,7 +174,7 @@ We also think that example **use cases** illustrating what is missing and/or imp
 
 ## Enhancing Benchmarks
 
-### Embracing Human Level Variation \- Enriching Benchmarks
+### Embracing Human Label Variation \- Enriching Benchmarks
 
 * Interrater variation, variance in ratings between raters  
   * Provides information about ambiguity, information about receiver  
@@ -188,8 +188,7 @@ We also think that example **use cases** illustrating what is missing and/or imp
 
 ### How to Sample Representative Data
 
-* Multilingual Model Benchmarking  
-  * 
+* Multilingual Model Benchmarking
 
 ### Enhanced Metadata during Benchmark Creation
 
@@ -245,3 +244,93 @@ We also think that example **use cases** illustrating what is missing and/or imp
   * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
   * Should we define a method for creating train/val/test splits?
 
+# Meeting 4
+
+When only providing a list of recommendations, these are frequently ignored, and often lead to no real change being made. Flagship papers take data, ignore the recommendations.
+
+### Current Concerns:
+
+* Difficult to stick to a concrete use case and instead focused on more general use cases  
+  * Could try to work on defining an evaluation that is novel and fits to the above properties  
+  * “Put money where our mouth is”  
+* Should first revisit what we wrote yesterday, are we happy with it as is or are there any changes we would like to make?
+
+### Questions to Ask When Designing Benchmarks \- Revision
+
+* **Purpose**  
+  * What is the goal of this benchmark?  
+  * What tasks are targeted and why?  
+  * What societal groups will this benchmark serve?  
+  * What are the backgrounds of the developers of the benchmark?  
+  * What are the demographics of the creators of the benchmark?  
+  * What modalities are included within this benchmark?  
+    * Are there considerations to be based on the mix and characteristics of the modalities?  
+* **Approach \- How**  
+  * What considerations do we have regarding the resources used to create this benchmark (cf. scaling laws for benchmark creation)?  
+  * How do we handle regulations/legal requirements surrounding this data?  
+* **Data**  
+  * To what extent will this benchmark provide valuable data?  
+  * To what extent will this benchmark provide interesting data?  
+  * To what extent will this benchmark provide usable data?  
+  * What demographics does the data represent?  
+  * What are we measuring as inputs and outputs of the benchmark?  
+  * Should synthetic data be used within this benchmark?  
+  * What is the minimum/maximum level of quality this benchmark includes?  
+    * How much does this vary?  
+  * **Sampling**  
+    * How has the data been sampled?  
+    * What does that imply in terms of representativeness?  
+      * What are you aiming to represent?  
+    * What demographics of the sample does this benchmark represent?  
+  * **Annotations**  
+    * Does this benchmark need annotations?  
+    * What annotations should be provided?  
+    * How do we account for [human label variation](https://aclanthology.org/2022.emnlp-main.731/)?   
+      * Indeterminism  
+      * Ambiguity  
+      * Disagreement  
+      * Demographics/Culture of raters  
+    * How [descriptive/prescriptive](https://aclanthology.org/2022.naacl-main.13/) will this benchmark be?  
+    * Annotation quality?  
+  * **Metadata**  
+    * What metadata should be available for data within this benchmark?  
+    * Have we accounted for all metadata that could be necessary both now and in the future for uses of this benchmark?  
+    * Do we include paradata within the metadata (how is the data collected)?  
+    * Will you report the costs of creating this benchmark?   
+      * Computationally  
+      * Monetarily  
+* **Metrics**  
+  * **Capabilities (Conceptual level)**  
+    * What [capabilities](https://arxiv.org/pdf/2007.04792) related to the task evaluated by the benchmark are relevant?  
+    * Which of these should be evaluated by this benchmark?  
+    * What capabilities can our benchmark not evaluate?  
+  * What metrics are relevant for this benchmark?  
+  * What categories of metrics are relevant for this benchmark?  
+  * How can we categorise our metrics?  
+  * Does our benchmark contain metrics that are currently recognised, if relevant?  
+  * How are the metrics represented?  
+  * How can different users of this benchmark compare this data?  
+  * What are key ways people who use the benchmark should be able to compare those assessed by the benchmark?  
+* **Scalability**  
+  * Can we scale this benchmark in a manageable way?  
+  * What must be taken into account when scaling this benchmark?  
+* **Longevity** (e.g., [Universal Dependencies](https://universaldependencies.org/))  
+  * How long will this benchmark stay relevant in its current form?   
+  * Should this benchmark be a living benchmark?  
+  * If a living benchmark, how often should this be updated?  
+  * How do we handle versioning of this benchmark?  
+  * How will long-term storage be secured? (e.g. Zenodo)  
+  * **Open-source & Licensing**  
+    * Will this benchmark be open-sourced?  
+    * How will we open-source this benchmark?  
+    * What license will open-source data be provided under?  
+  * **Enhancing Benchmarks**  
+    * Can we release this benchmark before it is perfect? (yes)  
+    * How do we develop a framework for future-proofing upgrading this benchmark?  
+    * How can we form a community for improving upon this benchmark?  
+* **Avoiding limitations**  
+  * What pitfalls should we be aware of?  
+  * Have we ensured to create a train/val/test split?  
+  * How do we motivate our train/val/test split?  
+  * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
+  * Should we define a method for creating train/val/test splits?
