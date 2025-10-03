@@ -72,6 +72,8 @@ Unedited (for now) notes from discussions
 	* Mix-method, combine
 
 
+![IMG_0247](https://github.com/user-attachments/assets/e32ac7d5-3d7e-4301-8040-5e7e34c9e1e3)
+
 ## Day 2
 * Proxy evaluations (example with graphical model, causal relationship)
 * Cognitive burden on evaluators AND researchers, i.e., the ones compiling the qual eval
@@ -112,6 +114,9 @@ Unedited (for now) notes from discussions
 	* Qual eval to inform quant eval
 	* Qual eval to explain/interpret quant eval
 	* Qual eval to improve qual eval
+
+![IMG_0248](https://github.com/user-attachments/assets/53d0abf1-24f7-44b6-8041-e99a3bfaac7d)
+
 
 ## Day 3
 * Using topic modeling for aggregating qualitative data
