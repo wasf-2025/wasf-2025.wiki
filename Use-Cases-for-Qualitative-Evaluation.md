@@ -13,11 +13,13 @@ Hypothetical case where qualitative can complement: The appearance of a yet unse
 
 Model of a virtual agent capable of conducting motivational interview MI sessions by dynamically adapting verbally and nonverbally to users in real time.
 
+Experiment:
+Validate the facial expression model: They were learned on an MI corpus. A diffusion model takes into account user’s current and previous facial expressions, dialogue acts, and agent’s facial expression.
+* 3 conditions: model, no facial expression, mismatch
+  * objective assessment: self-disclosure, operationalised as a combination of the number of words, sentiment valence, and sentimentality expressed by participants during the interaction.
+  * Subjective measures were collected via questionnaires assessing perceived attitude and alignment of behaviour, social rapport, and MI quality, the latter being measured using the CEMI and MITI scales.
+  * Link between facial expressions and MI: mediation analysis to examine whether the effect of perceived attitude on MI quality ratings was mediated by other social factors as social rapport.
 
-Validate the facial expression model: o   3 conditions: model, no facial expression, mismatch 
-* Objective assessment: self-disclosure, operationalised as a combination of the number of words, sentiment valence, and sentimentality
-* Subjective measures were collected via questionnaires assessing perceived attitude and alignment of behaviour, social rapport, and MI quality
-
-
-Validate the dialogue manager: o   2 conditions: model, LLM
-* Subjective measures of quality of the interaction: social rapport and MI quality
+* Validate the dialogue manager: The dialogue is generated using LLM. The dialogue manager is able to adapt to different user profiles and to users’ dialogue acts using RL.
+  * 2 conditions: model, LLM
+  * Subjective measures of quality of the interaction: social rapport and MI quality
