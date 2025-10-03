@@ -6,7 +6,8 @@ Are we talking about interaction
 - with respect to humans?
 - with respect to environment, eg LLM agents in a game?
 
-More systems are more interactive - and becoming more interactive - and evaluation needs to keep up.
+Interactive systems should be evaluated interactively.
+Corollary: More systems are more interactive than we think (and continuously becoming more so).
 
 # Example
 First vs Third person evaluations - interacting with an embodied agent vs watching & rating this interaction.
