@@ -24,6 +24,15 @@ Mixed-method evaluation leverages methodology from qualitative evaluation for im
 - Discrepancy
   - Observable behaviour vs. self-reflection vs. third party observer
 
+## GenAI - qualitative issues
+
+We immediately think about, e.g., visual quality for videos, but there are also other issues, as point out by Sepp Hochreiter
+https://neurips.cc/virtual/2024/invited-talk/101129 (see at 12:20)
+
+<img width="720" height="674" alt="Screenshot from 2025-10-02 10-38-00" src="https://github.com/user-attachments/assets/269232eb-a393-4e44-90d8-c23b45d4a98e" />
+
+
+
 
 ## Text-to-Speech
 * [Better Replacement for TTS Naturalness Evaluation](https://openreview.net/forum?id=cLm52z00j4)
