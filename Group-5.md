@@ -1,17 +1,17 @@
-# Group 5
+# Questions
 * **How to mix and match quantitative and qualitative evaluation?**
   * What are the blind spots of current evaluations that mostly rely quantitative methods?
   * Where in the development and evaluation process do qualitative methods fit?
   * How can qualitative methods complement and inform quantitative methods?
   * How to perform analysis of the mixed evaluation?
 
-
+# Resources
 * [[Resources on Mixed-Method Evaluation in Generative AI|Resources-on-Mixed‐Method-Evaluation-in-Generative-AI]]
 * [[Variable diffusion approach to scaling of pairwise comparison results|Variable-diffusion-approach-to-scaling-of-pairwise-comparison-results]]
 * [[RANSAC for triggering qualitative complements|Michael-Felsberg]]
 
-## Unedited (for now) notes from discussions
-### Day 1
+# Unedited Notes
+## Day 1
 * Swedish media council: classify video content based on age, harmful or not for children. "Age rating". Requirement. Penalizing more based on how far away the rating was
 	* Unforgivable errors, not captured by aggregate metric. Opposite to average measure in a sense
 	* Movie trailers as the data, public data
@@ -62,7 +62,7 @@
 * Relative vs absolute evaluation – normalization is hard
 * Easy to be biased/primed when analyzing qual eval
 
-#### Bigger picture
+### Bigger picture
 * We still want and need quantitative evaluation
 * Hard/impossible to condense "performance" or "quality" to a single number
 * There is not much work on conveying uncertainity and/or robustness
@@ -75,7 +75,7 @@
 	* Presentation
 	* Unfamiliarity
 
-#### Poster disposition
+### Poster disposition
 * Definition obj/subj, quant/qual
 * Methodology: learn to produce, learn to consume
 * Blind spots. What can't be quantified? Human judgement
@@ -85,9 +85,8 @@
 
 ![IMG_0247](https://github.com/user-attachments/assets/e32ac7d5-3d7e-4301-8040-5e7e34c9e1e3)
 
-***
 
-### Day 2
+## Day 2
 * Proxy evaluations (example with graphical model, causal relationship)
 * Cognitive burden on evaluators AND researchers, i.e., the ones compiling the qual eval
 * RANSAC method
@@ -131,10 +130,7 @@
 ![IMG_0248](https://github.com/user-attachments/assets/53d0abf1-24f7-44b6-8041-e99a3bfaac7d)
 
 
-***
-
-
-### Day 3
+## Day 3
 * Using topic modeling for aggregating qualitative data
 * Qualitative eval useful to avoid asking the wring questions
 	* Applying it to smaller groups
