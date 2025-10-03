@@ -1,0 +1,18 @@
+# Resources on Mixed-Method Evaluation in Generative AI
+[write some introduction and/or loose framework here]
+
+## Text-to-Speech
+* [Better Replacement for TTS Naturalness Evaluation](https://openreview.net/forum?id=cLm52z00j4)
+  * Applies coding to analyze text descriptions of “naturalness”
+
+## Text-to-Video
+* [Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning](https://arxiv.org/abs/2311.10709)
+  * Introduces JUstify their choICE (JUICE)
+
+## Natural Language Processing
+* [A Mixed-Methods Evaluation of LLM-Based Chatbots for Menopause](https://arxiv.org/abs/2502.03579)
+  * Qualitative observations on responses from chatbots
+* [LLM-as-a-qualitative-judge: automating error analysis in natural language generation](https://arxiv.org/abs/2506.09147)
+  * Not evaluating LLM output per se, but using LLMs to perform qualitative evaluation
+* [Large Language Model for Qualitative Research -- A Systematic Mapping Study](https://arxiv.org/abs/2411.14473)
+  * Small survey on the use of LLMs for qualitative evaluation
