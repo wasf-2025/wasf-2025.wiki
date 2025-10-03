@@ -1,5 +1,18 @@
 # Resources on Mixed-Method Evaluation in Generative AI
-[write some introduction and/or loose framework here]
+
+Mixed-method evaluation leverages methodology from qualitative evaluation for improving quantitative evaluation. To fully understand the need and the opportunities, the weaknesses, or blind spots, of the respective approaches need to be reflected:
+
+## Shortcomings of quantitative evaluation
+- Asking the wrong questions
+- Poorly formulated questions
+- Missing context
+- Availability bias
+- Missing insights from edge cases / outliers
+- Tendency of over-aggregating entangled variables
+- Difficulty of absolute anchoring to enable comparison
+- Interpretability / explainability
+
+
 
 ## Text-to-Speech
 * [Better Replacement for TTS Naturalness Evaluation](https://openreview.net/forum?id=cLm52z00j4)
