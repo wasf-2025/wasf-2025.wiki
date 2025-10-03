@@ -8,8 +8,7 @@ Short introduction (background, research interests).
 ---
 
 ## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
+- [Variable diffusion approach to scaling of pairwise comparison results](https://github.com/wasf-2025/wasf-2025/wiki/Variable-diffusion-approach-to-scaling-of-pairwise-comparison-results)
 
 ---
 
