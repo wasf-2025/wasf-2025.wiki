@@ -7,6 +7,7 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 - [[Group 7]]
 - [[Glossary page]] (Group 4 ++)
 - [[Group 5]]
+- [[Group 2]]
 - [[Meeting Notes (Example)]]
 - ...
 
