@@ -8,7 +8,7 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 - [[Glossary page]] (Group 4 ++)
 - [[Group 5]]
 - [[Group 2]]
-- [[Meeting Notes - Group 3]]
+- [[Meeting Notes ‐ Group 3]]
 - [[Meeting Notes (Example)]]
 - ...
 
