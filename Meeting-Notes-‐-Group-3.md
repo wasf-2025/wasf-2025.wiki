@@ -246,10 +246,9 @@ We also think that example **use cases** illustrating what is missing and/or imp
 
 # Meeting 4
 
-When only providing a list of recommendations, these are frequently ignored, and often lead to no real change being made. Flagship papers take data, ignore the recommendations.
-
 ### Current Concerns:
 
+* When only providing a list of recommendations, these are frequently ignored, and often lead to no real change being made. Flagship papers take data, ignore the recommendations.  
 * Difficult to stick to a concrete use case and instead focused on more general use cases  
   * Could try to work on defining an evaluation that is novel and fits to the above properties  
   * “Put money where our mouth is”  
@@ -268,6 +267,7 @@ When only providing a list of recommendations, these are frequently ignored, and
 * **Approach \- How**  
   * What considerations do we have regarding the resources used to create this benchmark (cf. scaling laws for benchmark creation)?  
   * How do we handle regulations/legal requirements surrounding this data?  
+  * Are there any ethical issues we should consider?  
 * **Data**  
   * To what extent will this benchmark provide valuable data?  
   * To what extent will this benchmark provide interesting data?  
@@ -334,3 +334,547 @@ When only providing a list of recommendations, these are frequently ignored, and
   * How do we motivate our train/val/test split?  
   * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
   * Should we define a method for creating train/val/test splits?
+
+# Meeting 5
+
+## Use Cases
+
+### Case 1: Expressive speech benchmark
+
+* There are several datasets, but only one benchmark  
+* Should we start in a place where there is not a lot of benchmarking working either?  
+* Examples:  
+  * [LibriQuote](https://arxiv.org/pdf/2509.04072)  
+  * [EXPRESSO](https://arxiv.org/pdf/2308.05725)  
+  * [Emotional Voices Dataset](https://arxiv.org/pdf/1806.09514)  
+  * [EmoBox](https://arxiv.org/pdf/2406.07162v1)  
+  * Junichi’s dataset
+
+* **Purpose**  
+  * What is the goal of this benchmark?  
+  * What tasks are targeted and why?  
+  * What societal groups will this benchmark serve? What languages will be covered?  
+  * What are the backgrounds of the developers of the benchmark?  
+  * What are the demographics of the creators of the benchmark?  
+  * What  input-/output modalities are included within this benchmark?  
+    * ~~Are there considerations to be based on the mix and characteristics of the modalities?~~  
+* **Approach \- How**  
+  * What considerations do we have regarding the resources used to create this benchmark (cf. scaling laws for benchmark creation)?  
+  * How do we handle regulations/legal requirements surrounding this data?  
+  * Are there any ethical issues we should consider?  
+* **Data**  
+  * To what extent will this benchmark provide valuable data?  
+  * To what extent will this benchmark provide interesting data?  
+  * To what extent will this benchmark provide usable data?  
+  * What demographics does the data represent?  
+  * What are we measuring as inputs and outputs of the benchmark?  
+  * Should synthetic data be used within this benchmark?  
+  * What is the minimum/maximum level of quality this benchmark includes?  
+    * How much does this vary?  
+  * **Sampling**  
+    * How has the data been sampled?  
+    * What does that imply in terms of representativeness?  
+      * What are you aiming to represent?  
+    * What demographics of the sample does this benchmark represent?  
+  * **Annotations**  
+    * Does this benchmark need annotations?  
+    * What annotations should be provided?  
+      * Is the annotation done by humans or automatic?  
+    * How do we account for [human label variation](https://aclanthology.org/2022.emnlp-main.731/)?   
+      * Indeterminism  
+      * Ambiguity  
+      * Disagreement  
+      * Demographics/Culture of raters  
+    * How [descriptive/prescriptive](https://aclanthology.org/2022.naacl-main.13/) will this benchmark be?  
+    * Annotation quality?  
+  * **Metadata**  
+    * What metadata should be available for data within this benchmark?  
+    * Have we accounted for all metadata that could be necessary both now and in the future for uses of this benchmark?  
+    * Do we include paradata within the metadata (how is the data collected)?  
+    * Will you report the costs of creating this benchmark?   
+      * Computationally  
+      * Monetarily  
+* **Metrics**  
+  * **Capabilities (Conceptual level)**  
+    * What [capabilities](https://arxiv.org/pdf/2007.04792) related to the task evaluated by the benchmark are relevant?  
+    * Which of these should be evaluated by this benchmark?  
+    * What capabilities can our benchmark not evaluate?  
+  * What metrics are relevant for this benchmark?  
+  * What categories of metrics are relevant for this benchmark?  
+  * How can we categorise our metrics?  
+  * Does our benchmark contain metrics that are currently recognised, if relevant?  
+  * How are the scores presented?  
+  * How can different users of this benchmark compare this data?  
+  * ~~What are key ways people who use the benchmark should be able to compare those assessed by the benchmark?~~  
+* **Scalability**  
+  * Can we scale this benchmark in a manageable way?  
+  * What must be taken into account when scaling this benchmark?  
+* **Longevity** (e.g., [Universal Dependencies](https://universaldependencies.org/))  
+  * How long will this benchmark stay relevant in its current form?   
+  * Should this benchmark be a living benchmark?  
+  * If a living benchmark, how often should this be updated?  
+  * How do we handle versioning of this benchmark?  
+  * How will long-term storage be secured? (e.g. Zenodo)  
+  * **Open-source & Licensing**  
+    * Will this benchmark be open-sourced?  
+    * How will we open-source this benchmark?  
+    * What license will open-source data be provided under?  
+  * **Enhancing Benchmarks**  
+    * Can we release this benchmark before it is perfect? (yes)  
+    * How do we develop a framework for future-proofing upgrading this benchmark?  
+    * How can we form a community for improving upon this benchmark?  
+* **Avoiding limitations**  
+  * What pitfalls should we be aware of?  
+  * Have we ensured to create a train/val/test split?  
+  * How do we motivate our train/val/test split?  
+  * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
+  * Should we define a method for creating train/val/test splits?
+
+### Case 2: Synthesis of human communicative behaviour benchmark
+
+* **Purpose**  
+  * What is the goal of this benchmark?  
+    * A benchmark for verbal and non-verbal joint communication  
+    * Can we in someway measure and understand how the visual modality correlates to how we assess the motion or overall communication with a system  
+    * Speech-Gesture Community  
+      * Goal is to be high level  
+      * Better at measuring what people say what they want to measure  
+      * Standardisation on what is best practices  
+      * Grow adaptation and connect ‘all the rest’  
+    * Text-to-Speech Community  
+      * Provide standardised evaluation, due to current variation in test sets people are using  
+      * Papers currently spend large amounts of time training models to detect features, claim model is better but may be due to their analysis methods only  
+    * Multimodal Synthesis Community  
+      * Grow the field and lower the barrier to entry and evaluation  
+      * Create incentives to start via a benchmark with low scores being available  
+        * Due to difficulty of tasks  
+  * What tasks are targeted and why?  
+    * Like to target:  
+      * TTS  
+      * Speech to gesture  
+      * Joint synthesis of text to speech and gesture  
+        * Gesture meaning head, body, and hands, not face  
+    * What are we measuring:  
+      * Gesture:  
+        * Visual realism \- is this like a real human making a gesture?  
+      * Speech  
+        * Unimodal realism measure, does this sound like a human talking  
+        * Is speech relevant to text?  
+        * Text should be realised in speech  
+          * Can text be recovered from speech?  
+      * Reason for both \- improve HCI  
+        * Improve communication channels created by modalities  
+    * Proposed thus far involves looking at both in isolation  
+      * Or, how does text connect to speech  
+      * Missing how gesture connects to both the text and speech  
+        * speech/text can be synthetic or real  
+      * If text connects well to speech, no need to check if text connects to gesture  
+        * Text cannot be recreated from gestures  
+        * Can validate if gesture is congruent to a given text \- Input-output congruence  
+    * Will NOT include:  
+      * Identity, is speaker identity correct, too much  
+      * Emotional appropriateness  
+  * What societal groups will this benchmark serve?  
+    * US English speaking people, demographics are as seen in a certain paper  
+    * Film and game industry  
+    * Developers of interactive avatars and agents  
+    * Potentially robotics  
+  * What are the backgrounds of the developers of the benchmark?  
+    * Speech synthesis, 3d animation and gestures, computer vision and computer graphics  
+    * Academic  
+  * What are the demographics of the creators of the benchmark?  
+    * Could be written, but no need for this current purpose  
+  * What input-/output modalities are included within this benchmark?  
+    * Text to speak (input modality)  
+    * Speech audio (sometimes input, sometimes output modality)  
+    * 3D motion (gesture) (output modality)  
+    * ~~Images and video (input modality)~~  
+* **Approach \- How**  
+  * What considerations do we have regarding the resources used to create this benchmark (cf. scaling laws for benchmark creation)?  
+    * Development/costs currently on:  
+      * Improving environments  
+      * Textures for male/female presenting avatars  
+      * Software suite  
+      * Command line interface for interacting more easily with the software  
+      * Visualiser \- good during development to look for bugs  
+      * Frontend and backend for user studies  
+      * All above acquired for free  
+    * Development/costs in the future:  
+      * Running evaluations to lower the barrier of entry  
+  * How do we handle regulations/legal requirements surrounding this data?  
+    * Data used is currently released under a license allowing research use  
+    * Require people to sign their motion they submit will become available publicly under a license that allows research use  
+    * User response data is released and will be anonymised, no publicly available information will be collected here, consent forms  
+  * Are there any ethical issues we should consider?  
+    * Deepfakes \- can be used for misleading others  
+    * May be some erasure due to the data being used, only evaluation how well it works for English for particular demographics in the dataset, along with demographics of respondents from online platforms  
+    * Unknown how personally identifiable people are from the dataset  
+* **Data**  
+  * To what extent will this benchmark provide valuable data?  
+    * Very little data currently exists on how humans consider other gestures  
+      * Important as allows for creating highly valuable data for use in model creation  
+  * To what extent will this benchmark provide usable data?  
+    * Can be used to figure out what is state of the art in terms of performance level as well as what methods are used to reach this level of performance  
+    * Can do studies of what can characterise synthetic data, and can determine what separates synthetic speech and motion from synthetic speech and motion  
+    * Once data is available on human preference and opinion, can look into what makes human like or dislike synthetic/natural motion/speech. What are drivers of these ratings  
+    * Can optimise for human opinion during system building  
+  * What demographics does the data represent?  
+    * Data: US English speaking people  
+    * Ratings: Different demographics (not limited to US, but limited by crowdsourcing?)  
+  * What are we measuring as inputs and outputs of the benchmark?  
+    * See above (and either remove   
+  * Will synthetic data be used within this benchmark?  
+    * Yes, but only in terms of system outputs submitted to the benchmark.  
+    * We have no control over whether people use synthetic data for training (but that is strictly speaking not part of the benchmark).Se  
+  * What is the minimum/maximum level of quality this benchmark includes?  
+    * Maximum is people speaking and moving  
+    * Minimum can be found from submitted data, or current data  
+    * How much does this vary?  
+      * A lot  
+  * **Sampling**  
+    * How has the data been sampled?  
+      * Manually, based on judgements of those working on project \- two in house experts  
+      * Gesture \- sub-selected from test set  
+      * Detailed sampling based on length of samples  
+      * Exclusion criteria based on motion artifacts  
+    * What does that imply in terms of representativeness?  
+      * Representative of average in the database  
+      * Worse for semantically linked gestures  
+      * What are you aiming to represent?  
+        * Average behaviour  
+        * Actually natural human motion  
+    * What demographics of the sample does this benchmark represent?  
+      * See above (but could be different if sampling is skewed).   
+      *   
+  * **Annotations/Judgements**  
+    * Does this benchmark need annotations?  
+      * Yes  
+    * What annotations should be provided?  
+      * Transcriptions for speech  
+      * Human opinions created during benchmarking process (adding data to benchmark)  
+      * Is the annotation done by humans or automatic?  
+        * Transcriptions – automated  
+        * Opinions – human  
+    * How do we account for [human label variation](https://aclanthology.org/2022.emnlp-main.731/)?   
+      * Indeterminism  
+      * Ambiguity  
+      * Disagreement  
+      * Demographics/Culture of raters  
+      * Yes, for human opinions.  
+      * Multiple ratings for each combination, between 2-7 ratings per combination  
+    * How [descriptive/prescriptive](https://aclanthology.org/2022.naacl-main.13/) will this benchmark be?  
+      * N/A  
+    * Annotation quality?  
+      * Dependent on automation quality  
+      * For human opinion, depends on human label variation  
+        * Use of attention checks, validate sticking to quality standard  
+  * **Metadata**  
+    * What metadata should be available for data within this benchmark?  
+      * Who is performing the gestures/speech (anonymised)  
+      * Annotators:  
+        * Demographics  
+        * Order of stimulus presentation  
+    * Have we accounted for all metadata that could be necessary both now and in the future for users of this benchmark?  
+      * TBD  
+    * Do we include paradata within the metadata (how is the data collected)?  
+      * Yes  
+      * Stimuli order, how presented to rater  
+      * Counterbalancing data  
+    * Will you report the costs of creating this benchmark?   
+      * Computationally  
+      * Monetarily  
+      * Added costs for annotators \- tied to UK living wage  
+      * Will add cost of evaluating a new system  
+* **Metrics**  
+  * **Capabilities (Conceptual level)**  
+    * What [capabilities](https://arxiv.org/pdf/2007.04792) related to the task evaluated by the benchmark are relevant?  
+    * Which of these should be evaluated by this benchmark?  
+    * What capabilities can our benchmark not evaluate?  
+  * What metrics are relevant for this benchmark?  
+    * Automated metrics  
+    * Fréchet gesture distance, beat alignment score  
+    * \+ more  
+    * TTSDS2?  
+  * What categories of metrics are relevant for this benchmark?  
+    * Automated  
+    * Human rated  
+  * How can we categorise our metrics?  
+    * Metrics can be categorised by what they measure  
+  * Does our benchmark contain metrics that are currently recognised, if relevant?  
+    * All automated metrics are taken from previous literature  
+    * Human evaluation are sourced by looking at existing papers, and what is most common, trying to assess the core  
+  * How are the scores presented?  
+    * Create web-based table with sortable data, with date-based data  
+    * Automated metrics presented separately  
+  * How can different users of this benchmark compare this data?  
+    * Via customisable presentation webpage  
+    * No single global score (which is already consistent with current practice in the field)  
+  * ~~What are key ways people who use the benchmark should be able to compare those assessed by the benchmark?~~  
+* **Scalability**  
+  * Can we scale this benchmark in a manageable way?  
+    * Yes.   
+      * Visual quality: Using ELO scores scales very well.  
+      * Other aspects: Only comparing a system to itself.   
+  * What must be taken into account when scaling this benchmark?  
+    * Depends on what we mean by scaling.  
+    * Above only about scaling to many systems.  
+    * Other possible interpretations: scaling to new tasks, new user groups, etc.  
+* **Longevity** (e.g., [Universal Dependencies](https://universaldependencies.org/))  
+  * How long will this benchmark stay relevant in its current form?  
+    * A year at most.  
+  * Should this benchmark be a living benchmark?  
+    * Yes, necessary.  
+    * Living leaderboard.  
+  * If a living benchmark, how often should this be updated?  
+    * At least once a year.  
+  * How do we handle versioning of this benchmark?  
+    * Plan:   
+      * Leaderboard is date marked.  
+      * Submissions tied to specific data sets.  
+  * How will long-term storage be secured? (e.g. Zenodo)  
+    * Zenodo  
+    * Depends on what others do for inclusion of others data  
+  * **Open-source & Licensing**  
+    * Will this benchmark be open-sourced?  
+      * Yes.  
+    * How will we open-source this benchmark?  
+      * Putting code on GitHub.  
+    * What license will open-source data be provided under?  
+      * Depends on data.   
+      * Motion: For research only.  
+      * Code could use a more permissive license.  
+  * **Enhancing Benchmarks**  
+    * Can we release this benchmark before it is perfect? (yes)  
+      * Yes, only partly  
+    * How do we develop a framework for future-proofing upgrading this benchmark?  
+      * Have broad plan  
+    * How can we form a community for improving upon this benchmark?  
+      * GENEA workshops – at different conferences that the community goes to  
+      * Market benchmark at conferences  
+* **Avoiding limitations**  
+  * What pitfalls should we be aware of?  
+    * So many …  
+  * Have we ensured to create a train/val/test split?  
+    * Yes  
+  * How do we motivate our train/val/test split?  
+    * Reusing official one  
+  * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
+    * Yes and no, though as not controlling data this is currently difficult, planned to still  
+  * Should we define a method for creating train/val/test splits?  
+    * Yes, want to in the future  
+    * 
+
+### Case 3: Culturally Aware Natural Language Inference
+
+Paper: [Culturally Aware Natural Language Inference](https://aclanthology.org/2023.findings-emnlp.509.pdf)  
+GitHub: [https://github.com/SALT-NLP/CulturallyAwareNLI](https://github.com/SALT-NLP/CulturallyAwareNLI)  [CulturallyAwareNLI](https://github.com/SALT-NLP/CulturallyAwareNLI)
+
+* **Purpose**  
+  * What is the goal of this benchmark?  
+    * Study how cultural norms affect language understanding.  
+    * Evaluate at which level LLMs are culturally aware.  
+    * Cultural awareness defined as:  
+      * Having knowledge of specific cultural norms.  
+      * Recognizing linguistic context that invoke cultural norms.  
+      * Accommodating cultural variation by making culture-specific interpretations.  
+  * What tasks are targeted and why?  
+    * Natural language inference (NLI)  
+  * What societal groups will this benchmark serve?  
+    * Focused on two ‘cultures’ \- US and India in first version of benchmark  
+    * May serve more depending on insights gained from studying cultural variation  
+  * What are the backgrounds of the developers of the benchmark?  
+    * Researchers from China located in the US  
+    * NLP Researchers  
+    * Others who assisted located in same lab  
+  * What are the demographics of the creators of the benchmark?  
+    * From China  
+  * What modalities are included within this benchmark?  
+    * Text only  
+    * Are there considerations to be based on the mix and characteristics of the modalities?  
+      * n/a  
+* **Approach \- How**  
+  * What considerations do we have regarding the resources used to create this benchmark (cf. scaling laws for benchmark creation)?  
+    * Initial discussions on cultural differences used for below points  
+    * Premise and hypothesis generation: LLM-generated (LLM Helpers) with human revision (NLP experts).  
+      * Human revision from authors to ensure validity  
+      * Relevant that authors were NLP experts not cultural experts  
+    * NLI judgements: Human (crowdsourced).  
+      * Showed crowd sourcers with statements to judge validity further  
+      * Mechanical Turk, hired from countries focused on  
+  * How do we handle regulations/legal requirements surrounding this data?  
+    * No obvious issues, as data is synthesized.  
+    * Paper does not state  
+    * Created by GPT-4 or GPT-%  
+  * Are there any ethical issues we should consider?  
+    * Synthesized data may contain artifacts and stereotyped gender or culture associations.  
+      * Attempted to remove these stereotypes  
+    * Annotators should be compensated fairly.  
+* **Data**  
+  * To what extent will this benchmark provide valuable data?  
+    * Judgements from varied backgrounds  
+    * Valuable despite its limitations, first to bring in cultural variation  
+      * ‘a good start’  
+  * To what extent will this benchmark provide usable data?  
+    * Very usable, follows a standard format, NLI task is old and well known  
+  * What demographics does the data represent?  
+    * Data synthesized using LLMs, likely to mainly reflect US mainstream culture due to LLM bias.  
+      * Aka, indian culture as represented by majority US trained data  
+    * Judgements collected in the US and India.  
+  * What are we measuring as inputs and outputs of the benchmark?  
+    * Inputs: premise-hypothesis pairs.  
+    * Outputs:  
+      * One of three labels \- Entail, Contradict, Neutral  
+  * Should synthetic data be used within this benchmark?  
+    * Inputs are synthetic, as generated by LLM, though verified via humans  
+  * What is the minimum/maximum level of quality this benchmark includes?  
+    * Unknown  
+    * How much does this vary?  
+      * Unknown  
+  * **Sampling**  
+    * How has the data been sampled?  
+      * Multi-stage process  
+        * To determine what to ask LLM for cultural norms looked at  
+          * Wikipedia  
+          * Reddit  
+          * Literature Search  
+          * Internet sources  
+        * Data generated by LLM  
+        * Selection process via humans \- bias introduction  
+    * What does that imply in terms of representativeness?  
+      * Representation of US culture is likely more representative, and is only presented in english  
+        * Limits selection of crowdworkers from India due to language, and likely to specific regions/cities  
+      * Attempting to represent two very diverse and varied cultures  
+      * What are you aiming to represent?  
+        * Aiming to represent culture of US and India and how these are represented by LLMs  
+    * What demographics of the sample does this benchmark represent?  
+      * Very complex  
+  * **Annotations**  
+    * Does this benchmark need annotations?  
+      * Yes  
+    * What annotations should be provided?  
+      * Likert type scale ratings 1-5 then transformed to 3 discrete labels \- process is cited  
+    * How do we account for [human label variation](https://aclanthology.org/2022.emnlp-main.731/)?   
+      * Indeterminism  
+      * Ambiguity  
+      * Disagreement  
+      * Demographics/Culture of raters  
+      * Captured as want to collect multiple judgements for each instance due to assumption of variation  
+      * All data is released, though likely average over given categories  
+    * How [descriptive/prescriptive](https://aclanthology.org/2022.naacl-main.13/) will this benchmark be?  
+      * Descriptive paradigm by allowing variation  
+    * Annotation quality?  
+      * Fleiss kappa  
+  * **Metadata**  
+    * What metadata should be available for data within this benchmark?  
+      * Annotator IDs should be  
+      * What model generated each data instance  
+      * Whether datapoint was corrected by humans  
+    * Have we accounted for all metadata that could be necessary both now and in the future for uses of this benchmark?  
+      * No  
+    * Do we include paradata within the metadata (how is the data collected)?  
+      * Yes, data is present on how data is presented, according to paper  
+      * Github though contains no metadata  
+    * Will you report the costs of creating this benchmark?   
+      * Computationally  
+      * Monetarily  
+      * Reported crowdworkers payment \- aimed to pay at least 12 USD/hour  
+      * Does not say cost of whole benchmark \- data generation etc.  
+* **Metrics**  
+  * **Capabilities (Conceptual level)**  
+    * What [capabilities](https://arxiv.org/pdf/2007.04792) related to the task evaluated by the benchmark are relevant?  
+      * Stated in early questions  
+        * Having knowledge of specific cultural norms.  
+        * Recognizing linguistic context that invoke cultural norms.  
+        * Accommodating cultural variation by making culture-specific interpretations.  
+      * How variation of cultural norms are represented  
+    * Which of these should be evaluated by this benchmark?  
+      * All of the above \- given limitations  
+    * What capabilities can our benchmark not evaluate?  
+      * Other cultures  
+      * Only captures english speakers, not Hindi speakers who do not speak english  
+  * What metrics are relevant for this benchmark?  
+    * Linguistic dimensions  
+    * Does have standard F1 Score  
+    * F1 Score also provided when clear difference exist between annotations  
+    * Computation was rather opaque  
+  * What categories of metrics are relevant for this benchmark?  
+    * Automated  
+    * Ablations  
+  * How can we categorise our metrics?  
+    *   
+  * Does our benchmark contain metrics that are currently recognised, if relevant?  
+    * Standard macro F1  
+    * New variations on known metrics  
+  * How are the metrics represented?  
+    * Tables, confusion matrices  
+  * How can different users of this benchmark compare this data?  
+    * ???  
+  * What are key ways people who use the benchmark should be able to compare those assessed by the benchmark?  
+    * ???  
+* **Scalability**  
+  * Can we scale this benchmark in a manageable way?  
+    * Scaling with respect to data: Needs budget for manual revision and manual judgements.  
+    * Scaling with respect to models evaluated: Currently not handled by the benchmark (no leaderboard or similar).  
+  * What must be taken into account when scaling this benchmark?  
+* **Longevity** (e.g., [Universal Dependencies](https://universaldependencies.org/))  
+  * How long will this benchmark stay relevant in its current form?   
+    * Hard to say, but at least a few years given the scarcity of similar datasets  
+  * Should this benchmark be a living benchmark?  
+    * Not set up as living benchmark  
+  * If a living benchmark, how often should this be updated?  
+    * n/a  
+  * How do we handle versioning of this benchmark?  
+    * n/a  
+  * How will long-term storage be secured? (e.g. Zenodo)  
+    * Dataset is a text file in a github repo  
+  * **Open-source & Licensing**  
+    * Will this benchmark be open-sourced?  
+      * github  
+    * How will we open-source this benchmark?  
+      * github  
+    * What license will open-source data be provided under?  
+      * No license available on github, no mention of license in paper	  
+  * **Enhancing Benchmarks**  
+    * Can we release this benchmark before it is perfect? (yes)  
+      * Yes, and probably this is what has been done.  
+    * How do we develop a framework for future-proofing upgrading this benchmark?  
+      * Not clear and not in scope for the benchmark creators.  
+    * How can we form a community for improving upon this benchmark?  
+      * Yes, it would be both interesting and feasible to add more “cultures” through a community effort, but it needs incentives and organization.  
+* **Avoiding limitations**  
+  * What pitfalls should we be aware of?  
+    * LLM synthesized premise-hypothesis pairs  
+    * Raters hired through a single platform (MTurk)  
+    * Examples in English only  
+  * Have we ensured to create a train/val/test split?  
+    * Not available  
+  * How do we motivate our train/val/test split?  
+    * Not available  
+  * Are multiple splits, or even a staggered data release, necessary? (e.g. [Universal Dependencies Data Split](https://universaldependencies.org/contributing/repository_files.html#data-split))  
+    * n/a  
+  * Should we define a method for creating train/val/test splits?  
+    * n/a
+
+    
+
+# Final Meeting
+
+Gustav’s remarks following this exercise:
+
+* Privacy is not covered  
+  * GDPR/personally identifiable data  
+  * Ethics  
+* We should explicitly list aspects of bias fairness, such as different underrepresented groups, languages, cultures  
+* Sticking to this list is a huge amount of work\! It is great for science, but bad for publishing  
+  * Joakim: It could be hierarchical – a light version and a full version  
+* How will we make this a living effort?  
+  * Barbara: Versioning  
+* Having a logo might be nice for recognition  
+* OpenReview  
+* Start
+
+Next Steps
+
+Implementation Plan
+
+Who is Driving the Effort?
