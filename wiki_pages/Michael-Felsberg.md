@@ -14,8 +14,11 @@ Short introduction (background, research interests).
 ---
 
 ## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
+### RANSAC for triggering qualitative complements
+
+Assume some kind of assessment made by humans ("ground truth") and its prediction by a model. The scatter plot could look like in the drawing below.
+
+
 
 ---
 
