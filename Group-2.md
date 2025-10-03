@@ -4,8 +4,6 @@
 
 ### Day 3 Notes
 
-**Group 2 Notes**
-
 1. **Definitions**  
 
    1. What is artificial intelligence (AI)?  
