@@ -10,7 +10,7 @@ To summarize, we identified four core solutions to the problem of _Raising the P
 
 > See also the final reporting slides for group 1.
 
-## Reshaping Incentives {#reshaping-incentives}
+## Reshaping Incentives
 
 Good evaluation is not always properly incentivized: reviewers and regulators might not realize that one way of evaluating is better than another way, journalists might cover “major advances” without realizing that the provided scores are cherry-picked, and customers might fall for good marketing, even though claims are at odds with outcomes of solid evaluation. Influencing the behavior of these third parties is challenging, we considered the following steps we can take: 
 
@@ -18,11 +18,11 @@ Good evaluation is not always properly incentivized: reviewers and regulators mi
 * Keeping track of calls for ‘stakeholder consultations’ for European, national or transnational AI regulations that involve evaluations (such as the EU’s Code of Practice).  
 * Providing educational materials that can be incorporated in AI bachelor, master and PhD programs to encourage indoctrinating students with evaluation practices even before they start working for major generative AI providers.
 
-### Who is driving the effort {#who-is-driving-the-effort}
+### Who is driving the effort
 
 Unclear \- none of the group members seem to be in a good position for driving this.
 
-## Providing Resources {#providing-resources}
+## Providing Resources
 
 We aim for creating an easy to find and easy to refer resource that lists the common pitfalls and best practices in GenAI evaluation, in ways that (1) make it easy for researchers to learn about these topics, and that (2) lend it the authority that researchers may lean on in disputes with editors or reviewers. For different audiences and uses, different styles of presenting the information might be needed. We believe three ‘media types’ would be useful:
 
@@ -30,20 +30,20 @@ We aim for creating an easy to find and easy to refer resource that lists the co
 * A format for ‘evaluation cards’ that succinctly describe the key aspects of evaluation needed for replication and trustworthiness – we will try to provide an example.  
 * A paper checking tool, that flags potential problems and perhaps automatically generates a draft evaluation card – we will try to provide a demo.
 
-### Who is driving the effort {#who-is-driving-the-effort-1}
+### Who is driving the effort
 
 All group members in different capacities.
 
-## Boosting Communication {#boosting-communication}
+## Boosting Communication
 
-### Concrete next steps {#concrete-next-steps}
+### Concrete next steps
 
 * Publish guidelines on how to release and market evaluation best-practices and benchmarks. With content along the lines of:  
   * share your work on twitter/linkedin/bluesky/reddit/discord/huggingface  
   * showcase your work with a website or demo  
   * reach out to people: DM / email them directly
 
-### Plan for implementing next steps {#plan-for-implementing-next-steps}
+### Plan for implementing next steps
 
 * Gather information  
   * Perform a literature study of relevant work/blogposts/projects  
@@ -52,13 +52,13 @@ All group members in different capacities.
 * Write the guide  
 * Publish the guide as a GitHub repo/page and add it as a reference to the WASF position paper (TBD).
 
-### Who is driving the effort {#who-is-driving-the-effort-2}
+### Who is driving the effort
 
 Mainly Valentina but also others from the group.
 
-## Tooling {#tooling}
+## Tooling
 
-### Concrete next steps {#concrete-next-steps-1}
+### Concrete next steps
 
 guidelines on how to build your benchmarks:  
 \- how and where to store data, private or not, using a viewer etc..  
@@ -67,12 +67,12 @@ guidelines on how to build your benchmarks:
 \- share it on github with a fixed version that you used for your experiments (making it reproducible)  
 \- best case scenario is to add it to an existing framework that is used.
 
-### Plan for implementing next steps {#plan-for-implementing-next-steps-1}
+### Plan for implementing next steps
 
 \- gather info  
 \- write the guide  
 \- publish the guide and use it as reference
 
-### Who is driving the effort {#who-is-driving-the-effort-3}
+### Who is driving the effort
 
 Mainly Nathan. Christoph is responsible for migrating the pitfall checker.
