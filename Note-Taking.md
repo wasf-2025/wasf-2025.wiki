@@ -9,6 +9,9 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 - [[Group 5]]
 - [[Group 2]]
 - [[Meeting Notes ‐ Group 3]]
+- Group 1
+  - [[Group 1 Meeting Notes]]
+  - [[Group 1 Final Reporting]]
 - [[Meeting Notes (Example)]]
 - ...
 
