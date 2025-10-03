@@ -6,7 +6,8 @@
   * How to perform analysis of the mixed evaluation?
 
 # Resources
-* [[Resources on Mixed-Method Evaluation in Generative AI|Resources-on-Mixed‐Method-Evaluation-in-Generative-AI]]
+* [[Use Cases|Use-Cases-for-Qualitative-Evaluation]]
+* [[Mixed-Method Evaluation in Generative AI|Resources-on-Mixed‐Method-Evaluation-in-Generative-AI]]
 * [[Variable diffusion approach to scaling of pairwise comparison results|Variable-diffusion-approach-to-scaling-of-pairwise-comparison-results]]
 * [[RANSAC for triggering qualitative complements|Michael-Felsberg]]
 
