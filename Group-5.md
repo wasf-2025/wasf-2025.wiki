@@ -1,4 +1,11 @@
 # Group 5
+* **How to mix and match quantitative and qualitative evaluation?**
+  * What are the blind spots of current evaluations that mostly rely quantitative methods?
+  * Where in the development and evaluation process do qualitative methods fit?
+  * How can qualitative methods complement and inform quantitative methods?
+  * How to perform analysis of the mixed evaluation?
+
+
 * [[Resources on Mixed-Method Evaluation in Generative AI|Resources-on-Mixed‐Method-Evaluation-in-Generative-AI]]
 * [[Variable diffusion approach to scaling of pairwise comparison results|Variable-diffusion-approach-to-scaling-of-pairwise-comparison-results]]
 * [[RANSAC for triggering qualitative complements|Michael-Felsberg]]
