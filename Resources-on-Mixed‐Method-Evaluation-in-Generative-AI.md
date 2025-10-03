@@ -12,6 +12,17 @@ Mixed-method evaluation leverages methodology from qualitative evaluation for im
 - Difficulty of absolute anchoring to enable comparison
 - Interpretability / explainability
 
+## Shortcomings of qualitative evaluation
+- Scalability
+- Reliability
+- Validity
+  - Internal/external?
+- Generalizability?
+- Lack of formalization
+  - Difficult to compare
+  - Replicability
+- Discrepancy
+  - Observable behaviour vs. self-reflection vs. third party observer
 
 
 ## Text-to-Speech
