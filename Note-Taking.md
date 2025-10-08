@@ -4,14 +4,15 @@ Use this page to link to specific sub-notes (e.g., meetings, ideas, decisions).
 ---
 
 ## 📂 Notes
-- [[Group 7]]
-- [[Glossary page]] (Group 4 ++)
-- [[Group 5]]
-- [[Group 2]]
-- [[Meeting Notes ‐ Group 3]]
+
 - Group 1
   - [[Group 1 Meeting Notes]]
   - [[Group 1 Final Reporting]]
+- [[Group 2]]
+- [[Meeting Notes ‐ Group 3]]
+- [[Glossary page]] (Group 4 ++)
+- [[Group 5]]
+- [[Group 7]]
 - [[Meeting Notes (Example)]]
 - ...
 
