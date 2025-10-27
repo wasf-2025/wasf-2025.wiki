@@ -1,24 +1,7 @@
 # Joaquin Vanschoren
-
-## 📖 About Me
 Associate Professor, TU Eindhoven  
  
-Short introduction (background, research interests).
+## 📖 About Me
+Me and my team aim to scientifically understand and build AI systems with advanced capabilities, and make AI accessible to benefit all of humanity.
 
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+I founded OpenML, a useful open science platform for machine learning, to streamline and accelerate reproducible AI research. I was the inaugural chair of the NeurIPS Datasets and Benchmarks track and am editor-in-chief of the DMLR journal, to incentivize and reward good data and evaluation practices in AI. I also co-chair the MLCommons AI Risk & Reliability working group to help make AI models safer through science. 

@@ -1,24 +1,8 @@
 # Clémentine Fourrier
-
-## 📖 About Me
 Head of evaluations, Hugging Face  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+My team and I have been working on evaluation of LLMs and agents since 2023. Notable work include:
+- the Open LLM Leaderboard (13K models evaluated over 2 years on SOTA benchmarks)
+- the GAIA benchmark, holistic agentic evaluation we published end of 2023 with Meta
+- lighteval (our LLM evaluation suite, covering hundreds of benchmarks across languages)

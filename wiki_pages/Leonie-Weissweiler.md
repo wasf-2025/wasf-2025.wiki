@@ -1,23 +1,5 @@
 # Leonie Weissweiler
-
-## 📖 About Me
 Postdoctoral Fellow, Uppsala University  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Testing
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+My research focuses on the relationship between language models and linguistic theory. In my PhD, I worked mainly on developing evaluations for the linguistic capabilities of large language models, with a specific focus on rare constructions with idiosyncratic properties, which remain a challenge. In addition, I’m now interested in simulating human language behaviour with computational models, and comparing their learning processes with different linguistic theories.

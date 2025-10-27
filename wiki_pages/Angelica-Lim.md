@@ -1,24 +1,5 @@
 # Angelica Lim
-
-## 📖 About Me
 Assistant Professor, Simon Fraser University  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+In a previous life, I led the Emotion and Expressivity teams for the Pepper humanoid robot. That experience "in-the-wild" led me to believe that we have a long way to go to crack nonverbal social intelligence for interactive agents. Now back in academia, my lab has been investigating this by creating multimodal simulated humans–generating voice, gesture, facial expressions, navigation trajectories that are adaptive to the agents and embodied context around them. We use data-driven generative modeling and diversity-aware affective computing, always coupled with human studies. (So many ethics applications!)

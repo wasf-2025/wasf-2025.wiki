@@ -1,24 +1,5 @@
 # Stacy Marsella
-
-## 📖 About Me
 Professor, Northeastern University  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+My interest is in computational modeling of human cognition, emotion, and social behavior. The work has been applied to the modeling of human behavior for large scale social simulations, realization of effective human-AI teamwork as well as design of virtual humans. 

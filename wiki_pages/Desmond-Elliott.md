@@ -1,24 +1,5 @@
 # Desmond Elliott
-
-## 📖 About Me
 Associate Professor, University of Copenhagen  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+Desmond is an Associate Professor and a Villum Young Investigator at the University of Copenhagen. His group currently focuses on tokenization-free language processing for low-resource languages, and multilingual vision-language modelling.

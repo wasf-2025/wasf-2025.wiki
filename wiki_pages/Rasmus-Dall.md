@@ -1,24 +1,7 @@
 # Rasmus Dall
-
-## 📖 About Me
 Senior Applied Research Scientist, Spotify  
  
-Short introduction (background, research interests).
+## 📖 About Me
+My background is in Speech Synthesis where I have worked across all aspects of TTS.
 
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+In general, I have had a particular interest in emotional, expressive, conversational speech, including the evaluation of such.

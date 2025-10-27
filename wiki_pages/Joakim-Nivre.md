@@ -1,24 +1,5 @@
 # Joakim Nivre
-
-## 📖 About Me
 Professor, Uppsala University  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+In my research I try to understand natural language from a computational perspective, focusing on how languages around the world use morphosyntax to encode meaning. I am one of the founders of the Universal Dependencies project, which tries to develop cross-linguistically consistent morphosyntactic annotation for the world’s languages. 

@@ -1,24 +1,5 @@
 # Barbara Plank
-
-## 📖 About Me
 bplank.github.io, LMU Munich  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+Professor for AI and Computational Linguistics at LMU Munich, co-director of the Center for Information and Language Processing (CIS) and lead of the Munich AI and NLP lab (MaiNLP). Research interests in embracing linguistic variation in NLP, from inclusion to low-resource languages and dialects to plausible variation in outputs, uncertainty at all levels, robust evaluation and generalization.

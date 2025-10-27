@@ -1,24 +1,5 @@
 # Stella Frank
-
-## 📖 About Me
 postdoc, Pioneer Centre for AI / University of Copenhagen  
  
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me
+Recently I have been working on image & text multimodal models, specifically evaluating their representations against cognitive concepts. I am interested in how to “align” concepts both across foundation models / modalities and to human representations, with an end goal of increasing the interpretability of these models.

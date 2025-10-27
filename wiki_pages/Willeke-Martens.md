@@ -1,24 +1,8 @@
 # Willeke Martens
-
-## 📖 About Me
 WASP Ph.D. student, Umeå University  
  
-Short introduction (background, research interests).
 
----
+## 📖 About Me
+I work at the intersection of theoretical computer science and large language models, focusing on the formal principles of guided generation—so I might be the odd duck in this pond. I also have a background in philosophy and teach philosophy of science and technology, which shapes how I think about the “why” behind what we measure.
 
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
 
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)

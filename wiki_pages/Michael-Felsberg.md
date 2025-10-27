@@ -1,15 +1,8 @@
 # Michael Felsberg
-
-## 📖 About Me
 Professor, Linköping University  
- 
-Short introduction (background, research interests).
 
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
+## 📖 About Me 
+My research interests include video object and instance segmentation, classification, segmentation, and registration of point clouds, as well as efficient machine learning techniques for incremental, few-shot, and long-tailed settings. Recent initiatives in my laboratory also tackle problems related to climate change and discovery of new materials, demonstrating how fundamental computer vision research can contribute to pressing global issues. I am a fellow of the IAPR, ELLIS, and AAIA, and part of WASP since its inception.
 
 ---
 
@@ -29,9 +22,3 @@ RANSAC (RANdom SAmple Consensus, https://en.wikipedia.org/wiki/Random_sample_con
 1. points that are not in the final inlier set are outlier and need special attention
 1. naiv option: go back to the human annotator and ask why the estimate and the annotation deviate
 
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)

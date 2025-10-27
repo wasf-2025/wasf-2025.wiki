@@ -1,24 +1,7 @@
 # Nathan Habib
+AI Engineer, HuggingFace 
 
-## 📖 About Me
-AI Engineer, HuggingFace  
- 
-Short introduction (background, research interests).
-
----
-
-## 📝 Seminar Notes
-- Note 1 …
-- Note 2 …
-
----
-
-## 💡 Ideas & Open Questions
-- Idea 1 …
-- Idea 2 …
-
----
-
-## 🔗 References
-- [Relevant paper 1](#)
-- [Relevant project link](#)
+## 📖 About Me 
+Working on LM evaluation since 2023.
+- Open LLM Leaderboard (1000s of models evaluated over 2 years on 7 benchmarks)
+- Lighteval, evaluation suite compiling thousands of benchmarks and backends (transformers, vllm, etc) 
